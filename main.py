@@ -14,9 +14,10 @@ MAX_CHARS = 200
 
 _HEAD = (
     "Production ready? It passes the tests I wrote, the tests I "
-    "deleted, and the one I haven't run yet. Ship it"
+    "deleted, and the one I haven't run yet \u2014 and I am not on call "
+    "tonight. Ship it."
 )
-_TAIL = " \u2014 rollback is just a feature with better branding."
+_TAIL = ""
 
 
 def resolve_output_file() -> str:
